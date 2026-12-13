@@ -330,7 +330,7 @@ Task-2-Exploratory-Data-Analysis/
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/ankitharashmireddy/Task-2-Exploratory-Data-Analysis
 ```
 
 Navigate to the project directory:
